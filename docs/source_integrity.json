@@ -1,0 +1,88 @@
+{
+  "core_revision": "V5.2",
+  "files": {
+    "adaptive.py": {
+      "source_sha256": "f06252408e12e2f3236e2382244447dacaf11407c02ef95384fffe6b331aa454",
+      "release_sha256": "e1d0f7d206d1225a5b3f46dc99194dc56becfda3d94987098dfb7344f63ed69c"
+    },
+    "android.py": {
+      "source_sha256": "786188f82e7be1181d94953e650306534eac2a490ce76247e602801a7deae4f7",
+      "release_sha256": "82b9084aaf24cbc7a5960ae4a59f3860133ecf92f113cc79d5d769a4372d5f4b"
+    },
+    "audit_contract.py": {
+      "source_sha256": "3732138c27e12aafb7c7a87bfe1e740b2494ccb608413fb8c1167813e172a9d3",
+      "release_sha256": "5924fc05fa0fb81430b906434f31c68f2d8f8223f569c027db6ceab628480e9a"
+    },
+    "audit_packet.py": {
+      "source_sha256": "6b39853e57f11491bf47e48e4341ccdba3065c0a371391651cda6f707e0e45ec",
+      "release_sha256": "1e3f8a04d8cd2a5266bdc3e5c99e5fecd821bea5d2a43cf410eb0052ee444e58"
+    },
+    "audit_service.py": {
+      "source_sha256": "b2a687c6d0f61ab26aeac0e74a0b474821660681125a32edd554ea26c34067cd",
+      "release_sha256": "7d719216b18b6931ad5ffbea22fea3c58df013c14fc9e986711f4a0c70a0b2bd"
+    },
+    "candidate_expansion.py": {
+      "source_sha256": "4cdbe8d7bc569867d5394d05b5886e87d1a565ba8e4f5d68b777f3a40bc0a878",
+      "release_sha256": "1aec301058827a3882553d2256649db07181ad566f8cecb9bd8480a6a54b77f2"
+    },
+    "evidence_verifier.py": {
+      "source_sha256": "654c42180574d9aa2ed7c499b6ec6f15d5dff872e46d52145fc85c71e3219989",
+      "release_sha256": "07808eba8407ae8e17f8c181e3bdebcfcb69ea4e08dfb8c254df71380811015f"
+    },
+    "file_lock.py": {
+      "source_sha256": "f40cf063b51474d7d1b78908908c57560a8fd92bc3070a7ef3dd7a06814c1464",
+      "release_sha256": "f40cf063b51474d7d1b78908908c57560a8fd92bc3070a7ef3dd7a06814c1464"
+    },
+    "incremental.py": {
+      "source_sha256": "e3ab0a43463602b2f0d2a2fe1d3d14d0cd60011a407611689bcd6c7b4f25c7cb",
+      "release_sha256": "f5bd14cd25e4f12f06820b5a9c25ad615f30d5fb259bad0f7ff570da894ad57e"
+    },
+    "ledger.py": {
+      "source_sha256": "53465494a515f40c15e3be881920489be35d1769456d2cb8d3225548dfa06824",
+      "release_sha256": "72a1fdfda7f1239401a0a42a28c3fc6d405276e476986a18b8b51675ed49388d"
+    },
+    "llm.py": {
+      "source_sha256": "4462ed12c8bec83faf91ca9d2f96ee357fd468d245aba843d5ee9dbd68b93f53",
+      "release_sha256": "e4593a513d47ade08dc5c4c5863124e96c861672689d9f8578cc85d48da78464"
+    },
+    "orchestrator.py": {
+      "source_sha256": "05f799ed533a690bb5c9b6e1bc3ede4dbfde64182a84b681cc1def649b7c6a86",
+      "release_sha256": "1cf13a4aa9c4d3ee3f91501441ff9c66fa9f82f1ebc847d6bb623045d3dec4e9"
+    },
+    "remote_web.py": {
+      "source_sha256": "997bb86964b3613602a20f9ab2fea07ca0ec69e0cd00fb9e7a7c616a1af96d9f",
+      "release_sha256": "7038df75d192fbd15d977cfd4aeb7ad18a42a24ecccdab7f249c29a3b0167e00"
+    },
+    "remote_web_render.py": {
+      "source_sha256": "9239416d9c38877c4b6ed889a5edf3495e52a8180df00aadee6a1384ecfa559e",
+      "release_sha256": "9239416d9c38877c4b6ed889a5edf3495e52a8180df00aadee6a1384ecfa559e"
+    },
+    "requirements_catalog.py": {
+      "source_sha256": "e52089509fc914e0847d7b0d02a668bc2a54c7de2041b8baec16f5d45dccef20",
+      "release_sha256": "c716280f73b366f159522a3cfa28369952bb2916264bba72dba87569e0cf1290"
+    },
+    "schemas.py": {
+      "source_sha256": "a06fa9be2cd5ec5c99d5c78fa49f5911191f76dfb276bd273102c8caf808e472",
+      "release_sha256": "5c6c5d45a09c75f6c542518411a2c407936cac122e5a8382378df774aace58b8"
+    },
+    "streaming.py": {
+      "source_sha256": "b2ebc8d2162448f7fd369150cb05c97c8a81b858bac4d73f12d95ea1d412c821",
+      "release_sha256": "43ff597aa6789d1884f4880acc7b8e0f448dd57f07f581b6ea6787a05eff51a3"
+    },
+    "usage.py": {
+      "source_sha256": "a21a67e6f0ca905c9c66bca4081eaa7361399b1da6b347225d6f8a357efc65d8",
+      "release_sha256": "b8510b18850c3e9e6d0a1a02bbbbf55189b56d5baba89fb1adf90c72a297070c"
+    },
+    "value_estimator.py": {
+      "source_sha256": "829a5f3589f30dbbea3c40773831552a2017252dad37fce8aa7c91caa3f927d6",
+      "release_sha256": "1b5955d36048469c243f8bdb8b1b756018943fe43b28f32671b299cd5d845b0b"
+    }
+  },
+  "java_worker_sha256": "4a45ecc95bbe07ad522f1b6f9a82cad8a9096b28c1be244edac4079d63b42c8e",
+  "changes": [
+    "Portable paths and environment variable names",
+    "Cross-platform process and file-lock support",
+    "English usage formatting"
+  ],
+  "role_prompts_preserved": true
+}

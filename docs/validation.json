@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "core_unit_tests": 10,
+  "core_unit_tests_passed": true,
+  "cli_import_and_help_checked": true,
+  "real_java_index_mock_llm_pipeline": true,
+  "online_model_calls_for_release_validation": 0,
+  "context_compact_share_frozen_evidence": true,
+  "role_prompts_unchanged": {
+    "adaptive.py:SCOUT": true,
+    "adaptive.py:PLAN": true,
+    "incremental.py:PROMPT": true,
+    "orchestrator.py:BEST_EFFORT_FINAL": true
+  },
+  "wheel_build_succeeded": true,
+  "dependency_assembly_recipe_executed": false,
+  "bundled_api_keys": false,
+  "bundled_apks": false,
+  "bundled_binary_tool_dependencies": false,
+  "bundled_experiment_artifacts": false,
+  "bundled_maintenance_or_scheduling_scripts": false,
+  "release_text_language": "English"
+}

@@ -1,0 +1,47 @@
+{
+  "model": "MiniMax-M3",
+  "base_url": "https://api.minimax.chat/v1",
+  "analysis": {
+    "budget_units": 20,
+    "max_actions": 20,
+    "initial_window": 28,
+    "selection_limit": 10,
+    "context_nodes": 64,
+    "scan_rounds": 2,
+    "shards_per_scan": 2,
+    "shard_max_bytes": 16384,
+    "shard_max_calls": 28,
+    "audit_rounds": 4,
+    "reserve_exploration_units": 6,
+    "max_model_attempts": 32,
+    "max_known_tokens": 400000,
+    "no_gain_rounds": 2
+  },
+  "audit": {
+    "max_bytes": 12288,
+    "max_tasks": 8
+  },
+  "execution": {
+    "workers": 16,
+    "tool_workers": 8,
+    "llm_timeout": 100,
+    "llm_retries": 1,
+    "final_passes": 3
+  },
+  "tools": {
+    "root": "external/tools",
+    "java": null,
+    "heap": "2g",
+    "timeouts": {
+      "index": 65,
+      "graph": 65,
+      "flow": 95,
+      "slice": 45,
+      "context": 45
+    }
+  },
+  "remote_web": {
+    "enabled": true,
+    "browser_executable_path": null
+  }
+}
